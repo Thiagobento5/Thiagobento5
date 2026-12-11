@@ -11,13 +11,6 @@ Meu objetivo é evoluir constantemente como desenvolvedor e transformar ideias e
 
 ---
 
-## 🌐 Onde me encontrar
-
-<p align="left">
-  <a href="https://github.com/Thiagobento5">
-    <img src="https://img.shields.io/badge/GitHub-Thiago-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
 
 ---
 
