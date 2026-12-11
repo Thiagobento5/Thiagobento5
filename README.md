@@ -12,8 +12,6 @@ Meu objetivo é evoluir constantemente como desenvolvedor e transformar ideias e
 ---
 
 
----
-
 ## 🧠 O que estou desenvolvendo
 
 - 💻 Desenvolvimento de aplicações web
@@ -63,7 +61,7 @@ Desenvolvimento de um sistema web para gerenciamento de uma oficina mecânica, c
 ---
 
 ## 📚 Atualmente estudando
-
+- HTML e Css
 - Java e Programação Orientada a Objetos
 - Spring Boot e desenvolvimento de APIs
 - JavaScript e React
