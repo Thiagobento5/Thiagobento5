@@ -11,6 +11,10 @@ Meu objetivo é evoluir constantemente como desenvolvedor e transformar ideias e
 
 ---
 
+## 🎯 Meu objetivo
+
+Construir uma carreira sólida na área de desenvolvimento de software, sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver aplicações que resolvam problemas reais.
+
 
 ## 🧠 O que estou desenvolvendo
 
@@ -70,9 +74,7 @@ Desenvolvimento de um sistema web para gerenciamento de uma oficina mecânica, c
 
 ---
 
-## 🎯 Meu objetivo
 
-Construir uma carreira sólida na área de desenvolvimento de software, sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver aplicações que resolvam problemas reais.
 
 ---
 
