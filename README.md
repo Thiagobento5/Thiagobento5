@@ -71,16 +71,12 @@ Desenvolvimento de um sistema web para gerenciamento de uma oficina mecânica, c
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiagobento5&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-## 🔥 Contribuições
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Thiagobento5&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🏆 Troféus
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Thiagobento5&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Thiagobento5&show_icons=true&theme=transparent&hide_border=true&hide_title=true&include_all_commits=true" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiagobento5&layout=compact&theme=transparent&hide_border=true&hide_title=true" />
 </p>
 
 ## 📚 Atualmente estudando
