@@ -80,8 +80,6 @@ Desenvolvimento de um sistema web para gerenciamento de uma oficina mecânica, c
 - SQL e PostgreSQL
 - Git e GitHub
 
----
-
 
 
 ---
