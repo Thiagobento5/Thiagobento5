@@ -64,19 +64,12 @@ Desenvolvimento de um sistema web para gerenciamento de uma oficina mecânica, c
 
 ---
 
-## 📊 GitHub Stats
+
+## 📊 Estatísticas
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Thiagobento5&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiagobento5&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Thiagobento5&show_icons=true&theme=transparent&hide_border=true&hide_title=true&include_all_commits=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiagobento5&layout=compact&theme=transparent&hide_border=true&hide_title=true" />
+  <img height="140" src="https://github-stats-extended.vercel.app/api?username=Thiagobento5&show_icons=true&theme=transparent&hide_border=true&hide_title=true" />
+  <img height="140" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Thiagobento5&layout=compact&theme=transparent&hide_border=true&hide_title=true" />
 </p>
 
 ## 📚 Atualmente estudando
