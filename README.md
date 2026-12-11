@@ -3,11 +3,11 @@
 💻 **Desenvolvedor em formação | Java & Spring Boot | Full Stack**  
 🇧🇷 Brasil
 
-Sou apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou direcionando meus estudos para o desenvolvimento Full Stack, com foco em Java, Spring Boot, React e banco de dados.
+Sou apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou direcionando meus estudos para o desenvolvimento Full Stack, com foco em Java, Spring Boot, React e bancos de dados.
 
-Gosto de aprender na prática, desenvolver projetos e entender como as aplicações funcionam desde a interface até o banco de dados.
+Gosto de aprender na prática, desenvolver projetos e compreender como uma aplicação funciona de ponta a ponta, desde a interface até a integração com o banco de dados.
 
-Meu objetivo é evoluir constantemente como desenvolvedor e transformar ideias em soluções reais.
+Meu objetivo é evoluir constantemente como desenvolvedor, aprimorar minhas habilidades e transformar ideias em soluções reais.
 
 ---
 
